@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividade 02</title>
+</head>
+<body>
+    <h1>Atividades Práticas – Introdução à Linguagem C</h1>
+
+<h2>Atividade 1</h2>
+ <p>
+     Olá, Mundo!
+     Crie um programa que exiba:
+     Olá, Mundo!
+     Bem-vindo à programação em C.
+ </p>
+<img src="img/atv1.PNG">
+<h3>Explicação</h3>
+<p>Nesse programa, utilizamos a biblioteca stdio.h, que permite utilizar comandos de entrada e saída, como o printf. 
+    Dentro da função main, usamos o printf para mostrar na tela as mensagens “Olá, Mundo!” e “Bem-vindo à programação em C.”. 
+     O \n serve para pular uma linha depois de cada mensagem. O return 0 indica que o programa foi encerrado corretamente.</p>
+
+
+<h2>Atividade 2</h2>
+ <p>Apresentação
+Solicite o nome e a idade do usuário e exiba uma mensagem de apresentação.</p>
+<img src="img/atv2.PNG">
+<h3>Explicação</h3>
+<p>
+    Nesse programa, são criadas duas variáveis, uma para armazenar o nome e outra para armazenar a idade.
+     A variável nome é do tipo char, utilizada para armazenar texto, enquanto idade é do tipo int, utilizada para números inteiros.
+      O comando scanf permite que o usuário digite essas informações.
+       Depois que os dados são armazenados, o comando printf apresenta uma mensagem utilizando o nome e a idade informados pelo usuário.
+</p>
+
+
+
+<h2>Atividade 3</h2>
+<p> Soma
+Leia dois números inteiros e exiba a soma.</p>
+<img src="img/atv3.PNG">
+<h3>Explicação</h3>
+<p>
+    Nesse programa, são criadas três variáveis inteiras para armazenar os dois números digitados pelo usuário e o resultado da soma.
+     O programa utiliza scanf para receber os dois números e depois realiza a operação utilizando o operador +.
+      O resultado é armazenado na variável soma e apresentado na tela através do printf.
+</p>
+
+
+<h2>Atividade 4</h2>
+ <p>Quatro operações
+Leia dois números e mostre soma, subtração, multiplicação e divisão inteira.</p>
+<img src="img/atv4.PNG">
+<h3>Explicação</h3>
+<p>
+    Nesse programa, o usuário informa dois números inteiros e o programa realiza quatro operações matemáticas com eles: soma, subtração, multiplicação e divisão.
+     Os operadores utilizados são + para soma, - para subtração, * para multiplicação e / para divisão. Como as variáveis são do tipo int, a divisão realizada é inteira, ou seja, caso o resultado tenha casas decimais, elas serão desconsideradas.
+     Também foi utilizado um if para verificar se o segundo número é diferente de zero, evitando uma divisão por zero.
+</p>
+
+
+<h2>Atividade 5</h2>
+ <p>Antecessor e sucessor
+Leia um número inteiro e mostre seu antecessor e sucessor.</p>
+<img src="img/atv5.PNG">
+<h3>Explicação</h3>
+<p>
+    Nesse programa, o usuário digita um número inteiro e o programa calcula seu antecessor e seu sucessor.
+     Para encontrar o antecessor, basta diminuir 1 do número informado, utilizando numero - 1.
+      Para encontrar o sucessor, basta adicionar 1, utilizando numero + 1. Depois disso, os dois resultados são exibidos na tela.
+</p>
+
+
+<h2>Atividade 6 – Média</h2>
+<p>Leia duas notas (float) e calcule a média.</p>
+<img src="img/atv6.PNG">
+<h3>Explicação</h3>
+<p>
+    Nesse programa, são utilizadas variáveis do tipo float, pois as notas podem possuir casas decimais.
+     O usuário informa duas notas e o programa soma as duas e divide o resultado por 2 para encontrar a média.
+      A fórmula utilizada é (nota1 + nota2) / 2. No printf, utilizamos %.2f para mostrar a média com duas casas decimais.
+    
+</p>
+
+<h2>Atividade 7</h2> 
+<p> Celsius para Fahrenheit
+    Leia uma temperatura em Celsius e converta usando F=(C*9/5)+32.
+</p>
+<img src="img/atv7.PNG">
+<h3>Explicação</h3>
+<p>
+    Nesse programa, o usuário informa uma temperatura em graus Celsius e o programa realiza a conversão para Fahrenheit.
+     Para isso, utilizamos a fórmula fornecida na atividade, que é F = (C * 9 / 5) + 32.
+      A temperatura é armazenada em uma variável do tipo float, pois pode possuir casas decimais.
+       Depois de realizar o cálculo, o resultado é apresentado na tela.
+    
+</p>
+
+
+
+<h2>Atividade 8</h2>
+<p>
+    Área do retângulo
+    Leia base e altura e calcule a área.
+</p>
+<img src="img/atv8.PNG">
+<h3>Explicação</h3>
+<p>
+    Nesse programa, o usuário informa a base e a altura de um retângulo.
+     Os dois valores são armazenados em variáveis do tipo float, permitindo que sejam utilizados números com casas decimais.
+      Para calcular a área, utilizamos a fórmula área = base * altura. O resultado é armazenado na variável area e depois mostrado na tela.
+</p>
+
+
+<h2>Atividade 9</h2> 
+<p>
+    Salário
+    Leia valor da hora e quantidade de horas trabalhadas. Calcule o salário.
+</p>
+<img src="img/atv9.PNG">
+<h3>Explicação</h3>
+<p>
+    Nesse programa, o usuário informa quanto recebe por hora e quantas horas trabalhou.
+     O valor da hora é armazenado em uma variável float, enquanto a quantidade de horas é armazenada em uma variável int.
+      Para calcular o salário, multiplicamos o valor recebido por hora pela quantidade de horas trabalhadas.
+       O resultado é então exibido na tela utilizando %.2f, para apresentar o valor com duas casas decimais.
+</p>
+
+
+<h2>Atividade 10</h2>
+<p>
+    Calculadora
+    Leia dois números e mostre soma, subtração, multiplicação, divisão e resto da
+    divisão.</p>
+    <img src="img/atv10.PNG">
+    <h3>Explicação</h3>
+    <p>
+        Nesse programa, o usuário informa dois números inteiros e o programa realiza várias operações matemáticas.
+         São calculadas a soma, a subtração, a multiplicação, a divisão e o resto da divisão.
+          O operador % é utilizado para descobrir o resto de uma divisão.
+           Por exemplo, quando fazemos 10 % 3, o resultado é 1, pois 1 é o que sobra da divisão de 10 por 3.
+            Assim como na atividade anterior, é importante verificar se o segundo número é zero antes de realizar uma divisão.
+    </p>
+
+
+    <h2>Desafio Extra</h2>
+    <p>
+        Solicite nome, idade, nota 1 e nota 2. Exiba uma ficha do aluno contendo os
+        dados e a média final.
+    </p>
+    <img src="img/atv11.PNG">
+    <h3>Explicação</h3>
+    <p>
+        No desafio extra, juntamos vários dos conceitos aprendidos nas atividades anteriores.
+         O programa solicita o nome, a idade e duas notas do aluno.
+          O nome é armazenado em uma variável de texto, a idade em uma variável inteira e as notas em variáveis do tipo float.
+           Depois que todas as informações são digitadas, o programa calcula a média das duas notas utilizando a fórmula (nota1 + nota2) / 2.
+            Por fim, todos os dados são apresentados na tela organizados como uma ficha do aluno, mostrando o nome, a idade, as duas notas e a média final.
+    </p>
+
+    
+</body>
+</html>
